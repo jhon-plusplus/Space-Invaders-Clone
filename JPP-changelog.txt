@@ -1,0 +1,5 @@
+- min and max float functions in utils module
+
+- boolean return in update to tell game class if entity is alive or not
+
+- removed const from entity parameter in Entity::onCollison() function
